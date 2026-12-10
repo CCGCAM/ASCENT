@@ -1,0 +1,17 @@
+---
+title: "WP01 — Cross-sensor harmonisation"
+---
+
+Develop a common spatial and spectral reference for satellite imaging spectroscopy data.
+
+**Participating institutions:** Wageningen University; Leiden University; University of Twente.
+
+## Research activities
+
+- Harmonise Level-1 observations from PRISMA, EnMAP, DESIS and FLEX.
+- Fill temporal gaps, retaining provenance flags for observed and reconstructed values.
+- Apply atmospheric correction and assess consistency against overlapping scenes, simulations and field data.
+
+## Expected contribution
+
+Analysis-ready radiance and surface reflectance cubes; open-source harmonisation tools.

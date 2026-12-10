@@ -1,0 +1,17 @@
+---
+title: "WP03 — From atmospheric correction to coupled Earth system retrieval"
+---
+
+Estimate atmospheric and vegetation properties jointly rather than treating atmospheric correction as a separate step.
+
+**Participating institutions:** Leiden University; SRON; Wageningen University; TU Delft; Utrecht University.
+
+## Research activities
+
+- Develop coupled surface–atmosphere radiative transfer and inversion.
+- Evaluate retrievals across contrasting ecosystems and sensor configurations.
+- Introduce spatial and temporal priors to improve consistency and parameter identifiability.
+
+## Expected contribution
+
+A physically consistent cross-mission retrieval framework.

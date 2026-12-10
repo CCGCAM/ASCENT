@@ -1,0 +1,17 @@
+---
+title: "WP04 — Multiscale hyperspectral retrieval of plant functional traits for ecosystem monitoring"
+---
+
+Quantify plant functional traits from leaf to landscape scale and evaluate their transferability across ecosystems.
+
+**Participating institutions:** University of Twente; NIOO-KNAW; Utrecht University; TU Delft; Wageningen University.
+
+## Research activities
+
+- Harmonise field and laboratory reference measurements.
+- Compare physically based and statistical retrieval approaches.
+- Test transferability and propagate uncertainties into spatial trait products.
+
+## Expected contribution
+
+Spatially explicit, uncertainty-aware vegetation trait products relevant to essential biodiversity variables.

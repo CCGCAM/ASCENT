@@ -1,0 +1,17 @@
+---
+title: "WP02 — Extending FLEX photosynthesis algorithms to other hyperspectral datasets"
+---
+
+Evaluate the transfer of FLEX photosynthesis retrievals to other imaging spectrometers and assess their value for ecosystem models.
+
+**Participating institutions:** University of Twente; Wageningen University; Leiden University; Utrecht University.
+
+## Research activities
+
+- Evaluate retrievals against field spectrometers, airborne imagery and flux observations.
+- Extend algorithms for light absorption, pigments and photosynthetic parameters to complementary missions.
+- Establish links between retrieved photosynthesis variables and the QUINCY model.
+
+## Expected contribution
+
+Cross-mission photosynthesis retrieval methods and a model–observation coupling framework.

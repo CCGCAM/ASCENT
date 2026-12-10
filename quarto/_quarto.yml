@@ -1,0 +1,78 @@
+project:
+  type: website
+  output-dir: _site
+website:
+  title: ASCENT
+  navbar:
+    left:
+    - text: Home
+      href: ../index.html
+    - href: index.qmd
+      text: Science
+    - href: work-packages.qmd
+      text: Work packages
+    - href: flex-calval.qmd
+      text: FLEX Cal/Val
+    - href: research-sites.qmd
+      text: Sites
+    - href: consortium.qmd
+      text: Who we are
+  sidebar:
+    style: docked
+    contents:
+    - href: index.qmd
+      text: About ASCENT
+    - href: objectives.qmd
+      text: Objectives
+    - href: work-packages.qmd
+      text: Work packages
+    - href: flex-calval.qmd
+      text: FLEX Cal/Val
+    - href: research-sites.qmd
+      text: Research sites
+    - href: field-campaigns.qmd
+      text: Campaigns
+    - href: consortium.qmd
+      text: Who we are
+    - href: publications.qmd
+      text: Publications
+    - href: resources.qmd
+      text: Resources
+    - href: news.qmd
+      text: News
+    - href: contact.qmd
+      text: Contact
+    - section: Work packages
+      contents:
+      - wp01.qmd
+      - wp02.qmd
+      - wp03.qmd
+      - wp04.qmd
+      - wp05.qmd
+      - wp06.qmd
+      - wp07.qmd
+      - wp08.qmd
+      - wp09.qmd
+      - wp10.qmd
+      - wp11.qmd
+  page-footer:
+    center: <section aria-label="Research funding" class="funding-bar"><div class="wrap funding-grid"><div><p class="eyebrow">Funded
+      by</p><p class="fund-note"><a href="https://www.nwo.nl/en/calls/use-of-space-infrastructure-for-vegetation-research">Use
+      of space infrastructure for vegetation research</a><br/><span>NWO GO programme · in collaboration with NLSA</span></p></div><div
+      class="fund-logos"><a aria-label="Dutch Research Council (NWO)" class="institution nwo" href="https://www.nwo.nl/en/calls/use-of-space-infrastructure-for-vegetation-research"
+      title="NWO funding call"><span class="logo-frame"><img alt="" data-remote="https://www.nwo-i.nl/sites/d10p.nwo-i.nl/files/styles/wide/public/afbeelding/2026-04/NWO%20logo.jpg.webp?itok=A5Rc4Sfe"
+      onerror="if(this.dataset.original){this.src=this.dataset.original;delete this.dataset.original}else if(this.dataset.remote){this.src=this.dataset.remote;delete this.dataset.remote}else{this.hidden=true}" onload="this.closest('.institution').classList.add('has-logo')"
+      src="../assets/logos/nwo-white.svg" data-original="../assets/logos/nwo.jpeg"/></span><span class="institution-name">Dutch Research Council (NWO)</span></a><a aria-label="Netherlands
+      Space Agency (NLSA)" class="institution nlsa" href="https://www.nlsa.nl/en/what-does-nlsa-do/stimulate-innovation/science-support/go-programme/"
+      title="GO programme"><span class="logo-frame"><img alt="" data-remote="https://www.nlsa.nl/app/uploads/2026/03/NLSA-LOGO-FC.png"
+      onerror="if(this.dataset.original){this.src=this.dataset.original;delete this.dataset.original}else if(this.dataset.remote){this.src=this.dataset.remote;delete this.dataset.remote}else{this.hidden=true}" onload="this.closest('.institution').classList.add('has-logo')"
+      src="../assets/logos/nlsa-white.svg" data-original="../assets/logos/nlsa.png"/></span><span class="institution-name">Netherlands Space Agency (NLSA)</span></a></div></div></section><div
+      class="quarto-credit">Website developed and maintained by Laboratory of Geo-information Science and Remote Sensing (GRS),
+      Wageningen University · <a href="https://github.com/CCGCAM/ASCENT">Source repository</a></div>
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+execute:
+  enabled: false

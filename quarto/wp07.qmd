@@ -1,0 +1,17 @@
+---
+title: "WP07 — Observing boreal forest responses to climate stressors from surface–atmosphere retrievals"
+---
+
+Investigate the response of boreal ecosystems to compound drought and heat events.
+
+**Participating institutions:** Vrije Universiteit Amsterdam; Wageningen University; Leiden University; SRON.
+
+## Research activities
+
+- Characterise dry-heat events with satellite and meteorological observations.
+- Evaluate improved joint surface–atmosphere and SIF retrievals using field and flux data.
+- Examine vegetation–snow and vegetation–drought feedbacks and implications for carbon exchange.
+
+## Expected contribution
+
+Evidence of climate-related changes in boreal vegetation functioning.

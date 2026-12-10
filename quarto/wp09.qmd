@@ -1,0 +1,17 @@
+---
+title: "WP09 — Modelling carbon uptake responses to external pressures"
+---
+
+Use vegetation and photosynthesis observations to constrain process-based carbon-cycle models.
+
+**Participating institutions:** Utrecht University and consortium collaborators.
+
+## Research activities
+
+- Evaluate modelled vegetation dynamics and carbon uptake against flux and satellite observations.
+- Investigate responses to environmental pressures using the QUINCY model.
+- Assess the information gained from assimilation of hyperspectral retrievals.
+
+## Expected contribution
+
+Improved constraints on modelled ecosystem carbon uptake and its response to environmental drivers.

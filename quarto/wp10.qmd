@@ -1,0 +1,17 @@
+---
+title: "WP10 — Projecting future ecosystem functioning through environmental digital twinning"
+---
+
+Integrate Earth observation and ecosystem models to explore future vegetation functioning.
+
+**Participating institutions:** TU Delft and consortium collaborators.
+
+## Research activities
+
+- Combine harmonised EO products with process-based ecosystem simulations.
+- Develop predictive geospatial AI approaches within a digital twin framework.
+- Evaluate ecosystem management and environmental scenarios.
+
+## Expected contribution
+
+An environmental digital twin for assessing ecosystem functioning and management options.

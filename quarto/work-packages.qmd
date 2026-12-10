@@ -1,0 +1,19 @@
+---
+title: Work packages
+---
+
+The programme is organised into eleven work packages. Select a work package for its research activities and expected contribution.
+
+| Work package | Research focus |
+|---|---|
+| [WP01](wp01.qmd) | Cross-sensor harmonisation |
+| [WP02](wp02.qmd) | Extending FLEX photosynthesis algorithms to other hyperspectral datasets |
+| [WP03](wp03.qmd) | From atmospheric correction to coupled Earth system retrieval |
+| [WP04](wp04.qmd) | Multiscale hyperspectral retrieval of plant functional traits for ecosystem monitoring |
+| [WP05](wp05.qmd) | FLEX Cal/Val and ecosystem functioning across scales towards CHIME |
+| [WP06](wp06.qmd) | Retrieval and interpretation of satellite SIF over Europe |
+| [WP07](wp07.qmd) | Observing boreal forest responses to climate stressors from surface–atmosphere retrievals |
+| [WP08](wp08.qmd) | Earth observation of ecosystem functioning under nitrogen deposition |
+| [WP09](wp09.qmd) | Modelling carbon uptake responses to external pressures |
+| [WP10](wp10.qmd) | Projecting future ecosystem functioning through environmental digital twinning |
+| [WP11](wp11.qmd) | Management and networking activities |

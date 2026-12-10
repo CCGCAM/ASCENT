@@ -1,0 +1,15 @@
+---
+title: Field and airborne campaigns
+---
+
+## Planned campaign activities
+
+Field campaigns connect ground references with UAV, airborne and satellite observations. The WP5 and FLORA programmes target forest and grassland environments, supported by measurements of plant traits, fluorescence, canopy structure and ecosystem fluxes.
+
+| Observation level | Planned measurements |
+|---|---|
+| Leaf | Spectroscopy, pigments, leaf water, dry matter and nutrients; physiological measurements where available |
+| Canopy | LAI, reflectance, SIF and structure |
+| UAV / airborne | Hyperspectral, thermal and LiDAR observations where available |
+| Flux towers | Carbon and water exchange, meteorology and fluorescence where available |
+| Satellite | FLEX, PRISMA, EnMAP, Sentinel-2 and complementary observations |

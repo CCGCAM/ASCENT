@@ -1,0 +1,17 @@
+---
+title: "WP06 — Retrieval and interpretation of satellite SIF over Europe"
+---
+
+Improve the consistency and interpretation of satellite solar-induced fluorescence across Europe.
+
+**Participating institutions:** Wageningen University; Utrecht University; University of Twente.
+
+## Research activities
+
+- Evaluate TROPOMI fluorescence retrievals and extend the approach to FLEX.
+- Assess cross-sensor differences and harmonise observations.
+- Investigate the relationship between fluorescence, photosynthetic activity and ecosystem model variables.
+
+## Expected contribution
+
+A harmonised SIF dataset and improved retrieval methods.

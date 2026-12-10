@@ -1,0 +1,17 @@
+---
+title: Resources and missions
+---
+
+## Space missions and observation networks
+
+- [ESA FLEX](https://www.esa.int/Applications/Observing_the_Earth/FutureEO/FLEX) — vegetation fluorescence and photosynthesis.
+- [Copernicus](https://www.copernicus.eu/) — European Earth observation, including Sentinel and CHIME information.
+- [EnMAP](https://www.enmap.org/) — imaging spectroscopy.
+- [PRISMA](https://www.asi.it/) — Italian hyperspectral Earth observation mission (ASI).
+- [ICOS](https://www.icos-cp.eu/) — integrated carbon observation network.
+
+## Related projects and tools
+
+- [HYDRA-EO](https://hydra-eo.eu/) — complementary ESA crop stress research.
+- [RTM-Suite](https://ccgcam.github.io/RTM-Suite/) — related radiative transfer modelling resources.
+- [NWO](https://www.nwo.nl/en) and [NLSA](https://www.nlsa.nl/en/) — programme information.

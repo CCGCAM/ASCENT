@@ -1,0 +1,23 @@
+---
+title: "WP05 — FLEX Cal/Val and ecosystem functioning across scales towards CHIME"
+---
+
+Validate FLEX vegetation products and examine how remotely sensed plant traits and fluorescence relate to ecosystem fluxes.
+
+**Participating institutions:** Wageningen University; University of Twente; Leiden University.
+
+## Research activities
+
+- Implement the FLORA reference measurement and sampling framework at Dutch forest and grassland sites.
+- Develop hybrid radiative transfer and machine-learning retrievals, spatial upscaling and uncertainty estimates.
+- Relate vegetation traits and SIF to gross primary productivity and latent heat flux; assess transferability to CHIME.
+
+## Expected contribution
+
+Reference datasets and validation assessments for FLEX Level-2B and Level-2C products.
+
+[Detailed FLEX Cal/Val and FLORA research plan](flex-calval.qmd).
+
+```{=html}
+<div class="esa-collaboration"><div><span class="eyebrow">In collaboration with ESA</span><p>FLEX Cal/Val through the ESA-approved FLORA project (PP0106840).</p><a class="esa-mission-link" href="https://www.esa.int/missions/about-us/directorates/earth-observation-programmes/futureeo/flex">ESA FLEX mission</a></div><a class="esa-logo" href="https://www.esa.int/missions/about-us/directorates/earth-observation-programmes/futureeo/flex" aria-label="European Space Agency – FLEX mission"><img src="../assets/logos/esa.svg" data-remote="https://brand.esa.int/wp-content/themes/brandcentre/assets/img/ESA_Logotype.svg" alt="European Space Agency" onload="this.parentElement.classList.add('has-logo')" onerror="if(this.dataset.remote){this.src=this.dataset.remote;delete this.dataset.remote}else{this.hidden=true}"><span>ESA<small>European Space Agency</small></span></a></div>
+```

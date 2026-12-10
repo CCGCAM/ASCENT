@@ -1,0 +1,53 @@
+---
+title: FLEX calibration and validation
+---
+
+```{=html}
+<div class="esa-collaboration"><div><span class="eyebrow">In collaboration with ESA</span><p>FLEX Cal/Val through the ESA-approved FLORA project (PP0106840).</p><a class="esa-mission-link" href="https://www.esa.int/missions/about-us/directorates/earth-observation-programmes/futureeo/flex">ESA FLEX mission</a></div><a class="esa-logo" href="https://www.esa.int/missions/about-us/directorates/earth-observation-programmes/futureeo/flex" aria-label="European Space Agency – FLEX mission"><img src="../assets/logos/esa.svg" data-remote="https://brand.esa.int/wp-content/themes/brandcentre/assets/img/ESA_Logotype.svg" alt="European Space Agency" onload="this.parentElement.classList.add('has-logo')" onerror="if(this.dataset.remote){this.src=this.dataset.remote;delete this.dataset.remote}else{this.hidden=true}"><span>ESA<small>European Space Agency</small></span></a></div>
+```
+
+
+## WP5 and ESA FLORA
+
+ASCENT WP5 develops a multiscale validation and retrieval framework for ESA’s Fluorescence Explorer (FLEX), building on the ESA-approved FLORA project (FLEX Leaf Observation and Retrieval via hybrid Approaches, PP0106840). 
+
+WP5 is hosted by Wageningen University, with the University of Twente and Leiden University. The supervisory team comprises Carlos Camino, Christiaan van der Tol and Lammert Kooistra.
+
+## FLEX products
+
+| Product group | Target variables |
+|---|---|
+| Level-2B | Solar-induced chlorophyll fluorescence (SIF) |
+| Level-2C | Leaf chlorophyll and carotenoid content, leaf area index (LAI), fraction of absorbed photosynthetically active radiation (fAPAR) |
+
+## WP5 research tasks
+
+### WP5.1 — FLEX Cal/Val implementation
+
+Collect spatially and temporally representative field, UAV, airborne and satellite reference observations at forest and grassland sites. Use elementary sampling units (ESUs) to support scaling to the 300 m FLEX footprint.
+
+### WP5.2 — Hybrid modelling and scaling
+
+Combine radiative transfer models (PROSAIL, INFORM and DART) with machine learning and multi-sensor observations. Quantify uncertainty from leaf and canopy retrieval through spatial aggregation.
+
+### WP5.3 — Linking with ecosystem functioning
+
+Relate retrieved traits and fluorescence to gross primary productivity (GPP) and latent heat flux from eddy covariance observations. Explore process-based models including SCOPE and STEMMUS–SCOPE.
+
+### WP5.4 — CHIME adaptation and transferability
+
+Adapt retrieval and scaling methods to CHIME spectral configurations, leveraging PRISMA, EnMAP and Sentinel-2 observations.
+
+Field instrumentation and sampling methods are described under [field campaigns](field-campaigns.qmd).
+
+## FLORA sites and partners
+
+The Dutch validation focus is Loobos, Speulderbos and Cabauw. FLORA additionally describes a complementary alfalfa site in Italy, linked to HYDRA-EO and MELA. This Italian site is not presented as an ASCENT core site.
+
+FLORA brings together WU-DES, University of Twente, TU Delft, KNMI and CNR-IBE. See [research sites](research-sites.qmd).
+
+## Expected outputs
+
+Traceable reference datasets, uncertainty-aware validation results, cross-sensor comparisons, reproducible retrieval tools and scientific publications. Results will be shared following consortium and mission data policies.
+
+[ICOS](https://www.icos-cp.eu/) · [HYDRA-EO](https://hydra-eo.eu/)

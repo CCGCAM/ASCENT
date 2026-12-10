@@ -1,0 +1,17 @@
+---
+title: "WP08 — Earth observation of ecosystem functioning under nitrogen deposition"
+---
+
+Assess how nitrogen deposition affects vegetation traits and ecosystem functioning across environmental gradients.
+
+**Participating institutions:** Netherlands Institute of Ecology (NIOO-KNAW) and consortium collaborators.
+
+## Research activities
+
+- Combine ecological field measurements and experimental observations with remotely sensed traits.
+- Compare responses across nitrogen deposition gradients and ecosystem types.
+- Evaluate the ability of hyperspectral observations to detect functional degradation.
+
+## Expected contribution
+
+Trait-based assessments of ecosystem responses to nitrogen deposition.

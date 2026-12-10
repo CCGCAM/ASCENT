@@ -1,0 +1,80 @@
+[
+  {
+    "id": "nwo",
+    "name": "Dutch Research Council (NWO)",
+    "website": "https://www.nwo.nl/en",
+    "source": "https://www.nwo-i.nl/sites/d10p.nwo-i.nl/files/styles/wide/public/afbeelding/2026-04/NWO%20logo.jpg.webp?itok=A5Rc4Sfe",
+    "file": "nwo.jpeg"
+  },
+  {
+    "id": "nlsa",
+    "name": "Netherlands Space Agency (NLSA)",
+    "website": "https://www.nlsa.nl/en/",
+    "source": "https://www.nlsa.nl/app/uploads/2026/03/NLSA-LOGO-FC.png",
+    "file": "nlsa.png"
+  },
+  {
+    "id": "wu",
+    "name": "Wageningen University",
+    "website": "https://www.wur.nl/en",
+    "source": "https://recognitionrewards.nl/wp-content/uploads/2021/01/wur_400x400.jpg?w=240",
+    "file": "wu.jpg"
+  },
+  {
+    "id": "ut",
+    "name": "University of Twente",
+    "website": "https://www.utwente.nl/en/",
+    "source": "https://www.utwente.nl/.utwente_base/ws2016/download.shtml?f=lS63Nlv1MGBtsJY8gHH2JSR-MGpDLYWMA_qsDHTfdF-xSeZIBE4MldgPyBgchdcy1CHqHg67DtR1MryP7aO4tmE3OP3M-Sw5HKRZYsPMMElG1EPCDzSRikH0QGZiXyHZU76-IghcRjs0VtoZ2kibIv9s_ceR5ckZqzQvusbkR4mwNpG57fBQVRodFAayE27JUq-sGyC40yga-qLFzcL4QAUjiUffJeq_obOFU9uJFsr7Ikt3cN2en4Fhx_TzqGeDz3HKTwHjTWz6pmEAzMs2bK8msaGh0Q_BxkMl.rUGbR2G7ZrqI7EXG.5Vt_Ral7AVpo11-vLRj7Qw",
+    "file": "ut.png"
+  },
+  {
+    "id": "leiden",
+    "name": "Leiden University",
+    "website": "https://www.universiteitleiden.nl/en",
+    "source": "https://recognitionrewards.nl/wp-content/uploads/2021/01/unileiden_400x400.jpg?w=400",
+    "file": "leiden.jpg"
+  },
+  {
+    "id": "uu",
+    "name": "Utrecht University",
+    "website": "https://www.uu.nl/en",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/8/83/Utrecht-univesrsity-logo.svg",
+    "file": "uu.svg"
+  },
+  {
+    "id": "tud",
+    "name": "Delft University of Technology",
+    "website": "https://www.tudelft.nl/en/",
+    "source": "https://cdn.worldvectorlogo.com/logos/tu-delft-2.svg",
+    "file": "tud.svg"
+  },
+  {
+    "id": "vu",
+    "name": "Vrije Universiteit Amsterdam",
+    "website": "https://vu.nl/en",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/3/39/VU_logo.png",
+    "file": "vu.png"
+  },
+  {
+    "id": "nioo",
+    "name": "Netherlands Institute of Ecology (NIOO-KNAW)",
+    "website": "https://nioo.knaw.nl/en",
+    "source": "https://www.drupal.nl/sites/default/files/styles/x_small_hq/public/image/2022-09/NIOO_logo_gestapeld_Nederlands-1.jpg?itok=KTxivz6d",
+    "file": "nioo.jpg"
+  },
+  {
+    "id": "sron",
+    "name": "SRON Space Research Organisation Netherlands",
+    "website": "https://www.sron.nl/en/",
+    "source": "https://www.nwo-i.nl/sites/d10p.nwo-i.nl/files/styles/wide/public/afbeelding/2026-04/SRON_Full_Black.jpg.webp?itok=JHMym-BH",
+    "file": "sron.webp"
+  },
+  {
+    "id": "esa",
+    "name": "European Space Agency (ESA)",
+    "website": "https://www.esa.int/missions/about-us/directorates/earth-observation-programmes/futureeo/flex",
+    "source": "https://brand.esa.int/wp-content/themes/brandcentre/assets/img/ESA_Logotype.svg",
+    "file": "esa.svg",
+    "permission_note": "Use only subject to ESA branding authorisation; see https://brand.esa.int/assets/logotype/"
+  }
+]

@@ -1,0 +1,19 @@
+---
+title: Research sites
+---
+
+## Netherlands — core validation landscapes
+
+| Site | Ecosystem | Research role |
+|---|---|---|
+| Loobos (NL-Loo) | Scots pine forest, Veluwe | ICOS flux observations; trait and fluorescence reference measurements; airborne and satellite scaling |
+| Speulderbos | Forest, Veluwe | Complementary spectral and structural sampling; continuous fluorescence observations |
+| Cabauw (NL-CBW) | Managed grassland | Atmospheric and ecosystem reference observations; validation across a contrasting vegetation type |
+
+## Wider ASCENT research
+
+The programme investigates forest and grassland ecosystems across European environmental gradients, with complementary tropical and boreal research sites supporting retrieval and ecosystem modelling. 
+
+## Complementary FLORA site
+
+An alfalfa cropping system in Italy is included in the FLORA proposal as a complementary validation site, supported by related ESA projects. It is not an ASCENT core site.

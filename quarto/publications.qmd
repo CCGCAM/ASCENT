@@ -1,0 +1,7 @@
+---
+title: Publications and outputs
+---
+
+Project publications, datasets and software will be listed here as they become available, with persistent identifiers and access conditions where applicable.
+
+Research outputs will follow FAIR principles and applicable mission and consortium data policies.

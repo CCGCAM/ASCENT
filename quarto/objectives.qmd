@@ -1,0 +1,23 @@
+---
+title: Scientific objectives
+---
+
+## O1 — Harmonise observations
+
+Create consistent analysis-ready hyperspectral radiance and reflectance datasets.
+
+## O2 — Retrieve and validate
+
+Develop physically based, uncertainty-aware vegetation and fluorescence retrievals.
+
+## O3 — Characterise ecosystems
+
+Quantify spatial and temporal variability of plant traits and ecosystem functioning.
+
+## O4 — Understand processes
+
+Link environmental drivers to vegetation physiology and carbon, water and energy fluxes.
+
+## O5 — Support adaptive management
+
+Translate Earth observation and ecosystem modelling into knowledge for management and restoration.
