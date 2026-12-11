@@ -2,7 +2,17 @@
 title: News and events
 ---
 
-## Mohammed Hajaldaw joins ASCENT WP5
+## NWO awards €3.2 million to ASCENT
+
+*30 June 2026 · Funding announcement*
+
+The Dutch Research Council (NWO) awarded €3,199,970 to the ASCENT consortium through the GO programme's thematic round on the use of space infrastructure for vegetation research. ASCENT will combine hyperspectral satellite observations, field measurements and ecosystem models to study vegetation change and ecosystem functioning from leaves to landscapes.
+
+[Read the NWO announcement](https://www.nwo.nl/en/news/consortium-awarded-32-million-euros-for-space-based-vegetation-research).
+
+## PhD researchers
+
+### Mohammed Hajaldaw joins ASCENT WP5
 
 [Mohammed Hajaldaw](https://www.wur.nl/en/persons/maa-mohammed-hajaldaw) has joined Wageningen University as a PhD researcher working on [WP5](wp05.qmd), which links FLEX calibration and validation with ecosystem functioning across scales. His research combines hyperspectral, thermal, fluorescence and flux observations.
 
