@@ -2,7 +2,12 @@
 title: "WP04 — Multiscale hyperspectral retrieval of plant functional traits for ecosystem monitoring"
 ---
 
-Quantify plant functional traits from leaf to landscape scale and evaluate their transferability across ecosystems.
+## Main goal
+
+Retrieve plant functional traits from field to satellite scale and test whether the methods remain reliable across ecosystems, sensors and spatial scales.
+
+**Host institution:** University of Twente  
+**Supervisors (proposal affiliations):** Roshanak Darvishzadeh (University of Twente); Haidi Abdullah (University of Twente); Stefan Dekker (NIOO-KNAW and Utrecht University)
 
 **Participating institutions:** University of Twente; NIOO-KNAW; Utrecht University; TU Delft; Wageningen University.
 
@@ -11,6 +16,13 @@ Quantify plant functional traits from leaf to landscape scale and evaluate their
 - Harmonise field and laboratory reference measurements.
 - Compare physically based and statistical retrieval approaches.
 - Test transferability and propagate uncertainties into spatial trait products.
+
+## Subactivities in the proposal
+
+- **WP4.1 — Ground reference:** collect and harmonise field and laboratory measurements for calibration.
+- **WP4.2 — Multiscale retrieval:** develop models that link leaf, canopy, airborne and satellite observations.
+- **WP4.3 — Transferability:** benchmark retrievals across ecosystems, scales and missions.
+- **WP4.4 — Trait products:** quantify uncertainty and produce spatially explicit trait maps.
 
 ## Expected contribution
 

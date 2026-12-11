@@ -2,7 +2,12 @@
 title: "WP02 — Extending FLEX photosynthesis algorithms to other hyperspectral datasets"
 ---
 
-Evaluate the transfer of FLEX photosynthesis retrievals to other imaging spectrometers and assess their value for ecosystem models.
+## Main goal
+
+Extend FLEX photosynthesis retrieval methods to field, airborne and other hyperspectral observations, then assess how their products can inform ecosystem models.
+
+**Host institution:** University of Twente  
+**Supervisors (proposal affiliations):** Christiaan van der Tol (University of Twente); Michiel van der Molen (Wageningen University); Karin Rebel (Utrecht University)
 
 **Participating institutions:** University of Twente; Wageningen University; Leiden University; Utrecht University.
 
@@ -11,6 +16,12 @@ Evaluate the transfer of FLEX photosynthesis retrievals to other imaging spectro
 - Evaluate retrievals against field spectrometers, airborne imagery and flux observations.
 - Extend algorithms for light absorption, pigments and photosynthetic parameters to complementary missions.
 - Establish links between retrieved photosynthesis variables and the QUINCY model.
+
+## Subactivities in the proposal
+
+- **WP2.1 — Proximal and airborne observations:** assess methods for deriving photosynthetic products close to the canopy.
+- **WP2.2 — Other satellite missions:** adapt the retrievals to hyperspectral data beyond FLEX.
+- **WP2.3 — Model link:** connect remotely sensed photosynthesis variables with land-surface modelling.
 
 ## Expected contribution
 

@@ -2,17 +2,23 @@
 title: About ASCENT
 ---
 
-ASCENT investigates how vegetation responds to environmental pressures by combining imaging spectroscopy, ecology and ecosystem modelling. A central challenge is to distinguish changes in plant physiology from differences in canopy structure, atmospheric conditions and observation scale.
+**Advancing hyperSpectral imaging for Cross-scale Ecosystem fuNctioning and vegeTation research.**
 
-## Scientific approach
+ASCENT investigates how drought, heat and nitrogen deposition affect vegetation and the exchange of carbon, water and energy between ecosystems and the atmosphere. It brings together satellite imaging spectroscopy, field observations and ecosystem models to understand these changes from individual leaves to large regions.
 
-The programme develops consistent hyperspectral datasets and coupled surface–atmosphere retrievals, supported by field and airborne reference measurements. Plant functional traits and photosynthesis indicators are evaluated against process-based ecosystem models to improve understanding of carbon, water and energy exchange.
+## The scientific challenge
 
-The research spans leaf, canopy, landscape and continental scales, with complementary observations from PRISMA, EnMAP, DESIS, TROPOMI, FLEX and CHIME.
+A change in a satellite spectrum can reflect plant physiology, canopy structure or conditions in the atmosphere. ASCENT develops methods to separate these effects, so that observations of plant traits and solar-induced chlorophyll fluorescence (SIF) can be interpreted as evidence about ecosystem functioning. SIF is light emitted by vegetation that helps researchers study photosynthetic activity.
 
-## Programme structure
+## How the research works
 
-- [Scientific objectives](objectives.qmd)
-- [Work packages](work-packages.qmd)
-- [Research sites](research-sites.qmd)
-- [Consortium](consortium.qmd)
+1. **Build consistent observations.** Harmonise data from imaging spectrometers and fluorescence missions, including PRISMA, EnMAP, DESIS, TROPOMI, FLEX and CHIME.
+2. **Measure and validate vegetation signals.** Combine satellite data with leaf, canopy, airborne and flux-tower measurements to estimate plant traits and SIF with traceable uncertainty.
+3. **Test ecosystem processes.** Compare observations with process-based vegetation models to examine responses to drought, heat and nitrogen deposition.
+4. **Explore future responses.** Integrate observations and models in an environmental digital twin for the Veluwe, aimed at supporting adaptive ecosystem management.
+
+## From field sites to wider regions
+
+Dutch forest and grassland sites provide intensive reference measurements, including the FLEX calibration and validation work. European observation networks and selected tropical and boreal sites help test whether methods transfer across ecosystems and scales. The programme links these measurements to eleven work packages carried out by the consortium.
+
+Explore the [scientific objectives](objectives.qmd), [work package structure](work-packages.qmd), [research sites](research-sites.qmd) and [consortium](consortium.qmd).

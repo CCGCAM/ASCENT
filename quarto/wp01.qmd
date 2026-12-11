@@ -2,7 +2,12 @@
 title: "WP01 — Cross-sensor harmonisation"
 ---
 
-Develop a common spatial and spectral reference for satellite imaging spectroscopy data.
+## Main goal
+
+Create harmonised, gap-filled hyperspectral data cubes so observations from different sensors can be compared and used by the other work packages.
+
+**Host institution:** Wageningen University  
+**Supervisors (proposal affiliations):** Dainius Masiliūnas (Wageningen University); Nandika Tsendbazar (Wageningen University)
 
 **Participating institutions:** Wageningen University; Leiden University; University of Twente.
 
@@ -11,6 +16,13 @@ Develop a common spatial and spectral reference for satellite imaging spectrosco
 - Harmonise Level-1 observations from PRISMA, EnMAP, DESIS and FLEX.
 - Fill temporal gaps, retaining provenance flags for observed and reconstructed values.
 - Apply atmospheric correction and assess consistency against overlapping scenes, simulations and field data.
+
+## Subactivities in the proposal
+
+- **WP1.1 — Cross-sensor harmonisation:** align spatial and spectral properties of satellite observations.
+- **WP1.2 — Temporal gap filling:** reconstruct missing observations while retaining provenance and uncertainty.
+- **WP1.3 — Atmospheric correction:** work with WP3 to produce consistent surface-reflectance data cubes.
+- **WP1.4 — Validation:** test the cubes against simulations, overlapping observations and field reference data.
 
 ## Expected contribution
 

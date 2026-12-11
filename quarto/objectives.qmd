@@ -2,22 +2,19 @@
 title: Scientific objectives
 ---
 
-## O1 — Harmonise observations
+ASCENT connects five objectives, moving from consistent satellite observations to evidence for ecosystem management.
 
-Create consistent analysis-ready hyperspectral radiance and reflectance datasets.
+```{=html}
+<section class="objectives-section" aria-labelledby="objectives-path-title">
+  <h2 id="objectives-path-title">From observations to action</h2>
+  <ol class="objectives-flow">
+    <li><span class="objective-number">O1</span><h3>Harmonise observations</h3><p>Build consistent hyperspectral datasets across sensors and scales.</p></li>
+    <li><span class="objective-number">O2</span><h3>Retrieve and validate</h3><p>Estimate vegetation traits and fluorescence with traceable uncertainty.</p></li>
+    <li><span class="objective-number">O3</span><h3>Characterise ecosystems</h3><p>Map how plant traits and ecosystem functioning vary across space and time.</p></li>
+    <li><span class="objective-number">O4</span><h3>Understand processes</h3><p>Connect environmental pressures with vegetation responses and ecosystem fluxes.</p></li>
+    <li><span class="objective-number">O5</span><h3>Support adaptive management</h3><p>Turn ecological understanding into evidence for management decisions.</p></li>
+  </ol>
+</section>
+```
 
-## O2 — Retrieve and validate
-
-Develop physically based, uncertainty-aware vegetation and fluorescence retrievals.
-
-## O3 — Characterise ecosystems
-
-Quantify spatial and temporal variability of plant traits and ecosystem functioning.
-
-## O4 — Understand processes
-
-Link environmental drivers to vegetation physiology and carbon, water and energy fluxes.
-
-## O5 — Support adaptive management
-
-Translate Earth observation and ecosystem modelling into knowledge for management and restoration.
+Field measurements help validate the satellite estimates. Comparing those observations with ecosystem models tests the processes behind the patterns and informs each stage of the research. [Explore the work packages](work-packages.qmd).

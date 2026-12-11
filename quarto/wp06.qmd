@@ -2,7 +2,12 @@
 title: "WP06 — Retrieval and interpretation of satellite SIF over Europe"
 ---
 
-Improve the consistency and interpretation of satellite solar-induced fluorescence across Europe.
+## Main goal
+
+Produce consistent solar-induced fluorescence (SIF) retrievals from TROPOMI and FLEX for analysing vegetation activity and evaluating ecosystem models across Europe.
+
+**Host institution:** Wageningen University  
+**Supervisors (proposal affiliations):** Folkert Boersma (Wageningen University); Gerbrand Koren (Utrecht University); Christiaan van der Tol (University of Twente)
 
 **Participating institutions:** Wageningen University; Utrecht University; University of Twente.
 
@@ -11,6 +16,13 @@ Improve the consistency and interpretation of satellite solar-induced fluorescen
 - Evaluate TROPOMI fluorescence retrievals and extend the approach to FLEX.
 - Assess cross-sensor differences and harmonise observations.
 - Investigate the relationship between fluorescence, photosynthetic activity and ecosystem model variables.
+
+## Subactivities in the proposal
+
+- **WP6.1 — TROPOMI SIF:** improve the retrieval algorithm and its consistency with the historical SIF record.
+- **WP6.2 — FLEX SIF:** develop and harmonise fluorescence retrievals for FLEX.
+- **WP6.3 — Validation:** compare satellite SIF with WP5 reference data and ecosystem flux observations.
+- **WP6.4 — Combined products:** connect SIF with hyperspectral vegetation-trait information.
 
 ## Expected contribution
 

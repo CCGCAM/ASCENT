@@ -2,18 +2,72 @@
 title: Work packages
 ---
 
-The programme is organised into eleven work packages. Select a work package for its research activities and expected contribution.
+ASCENT's work packages share observations, reference measurements and models. The early WPs prepare and interpret hyperspectral data; field validation tests the resulting vegetation products; later WPs use them to study ecosystem pressures and forecast responses. The diagram shows this main flow, while WP11 coordinates collaboration across the programme. Select a WP for its full research plan.
 
-| Work package | Research focus |
-|---|---|
-| [WP01](wp01.qmd) | Cross-sensor harmonisation |
-| [WP02](wp02.qmd) | Extending FLEX photosynthesis algorithms to other hyperspectral datasets |
-| [WP03](wp03.qmd) | From atmospheric correction to coupled Earth system retrieval |
-| [WP04](wp04.qmd) | Multiscale hyperspectral retrieval of plant functional traits for ecosystem monitoring |
-| [WP05](wp05.qmd) | FLEX Cal/Val and ecosystem functioning across scales towards CHIME |
-| [WP06](wp06.qmd) | Retrieval and interpretation of satellite SIF over Europe |
-| [WP07](wp07.qmd) | Observing boreal forest responses to climate stressors from surface–atmosphere retrievals |
-| [WP08](wp08.qmd) | Earth observation of ecosystem functioning under nitrogen deposition |
-| [WP09](wp09.qmd) | Modelling carbon uptake responses to external pressures |
-| [WP10](wp10.qmd) | Projecting future ecosystem functioning through environmental digital twinning |
-| [WP11](wp11.qmd) | Management and networking activities |
+```{=html}
+<figure class="wp-figure" aria-label="ASCENT work package structure">
+  <div class="wp-diagram">
+    <aside class="wp-governance">
+      <span class="wp-governance-kicker">Across all stages</span>
+      <a href="wp11.html"><strong>WP11</strong><span>Management and networking</span></a>
+      <p>Coordination, knowledge exchange and collaboration.</p>
+    </aside>
+    <div class="wp-stages">
+      <section class="wp-stage" aria-labelledby="wp-stage-1">
+        <div class="wp-stage-heading"><span class="wp-stage-index">01</span><div><h2 id="wp-stage-1">Observation foundation</h2><p>Data preparation and physically consistent retrieval</p></div><span class="wp-objectives">O1 · O2</span></div>
+        <div class="wp-cards wp-cards-three">
+          <a href="wp01.html"><strong>WP01</strong><span>Cross-sensor harmonisation</span></a>
+          <a href="wp02.html"><strong>WP02</strong><span>Photosynthesis algorithms</span></a>
+          <a href="wp03.html"><strong>WP03</strong><span>Coupled surface–atmosphere retrieval</span></a>
+        </div>
+        <p class="wp-output"><span>Research output</span> Harmonised, analysis-ready observations</p>
+      </section>
+      <section class="wp-stage" aria-labelledby="wp-stage-2">
+        <div class="wp-stage-heading"><span class="wp-stage-index">02</span><div><h2 id="wp-stage-2">Vegetation state</h2><p>Traits, fluorescence and responses across scales</p></div><span class="wp-objectives">O2 · O3</span></div>
+        <div class="wp-cards wp-cards-four">
+          <a href="wp04.html"><strong>WP04</strong><span>Plant trait retrieval</span></a>
+          <a href="wp05.html"><strong>WP05</strong><span>FLEX Cal/Val</span></a>
+          <a href="wp06.html"><strong>WP06</strong><span>Satellite SIF</span></a>
+          <a href="wp07.html"><strong>WP07</strong><span>Climate stress responses</span></a>
+        </div>
+        <p class="wp-output"><span>Research output</span> Validated trait and SIF products</p>
+      </section>
+      <section class="wp-stage" aria-labelledby="wp-stage-3">
+        <div class="wp-stage-heading"><span class="wp-stage-index">03</span><div><h2 id="wp-stage-3">Ecosystem processes</h2><p>Environmental pressures and carbon exchange</p></div><span class="wp-objectives">O4</span></div>
+        <div class="wp-cards wp-cards-two">
+          <a href="wp08.html"><strong>WP08</strong><span>Nitrogen deposition</span></a>
+          <a href="wp09.html"><strong>WP09</strong><span>Carbon uptake modelling</span></a>
+        </div>
+        <p class="wp-output"><span>Research output</span> Interpretable ecosystem models and scenarios</p>
+      </section>
+      <section class="wp-stage" aria-labelledby="wp-stage-4">
+        <div class="wp-stage-heading"><span class="wp-stage-index">04</span><div><h2 id="wp-stage-4">From knowledge to decisions</h2><p>Integrating observations and models</p></div><span class="wp-objectives">O5</span></div>
+        <div class="wp-cards wp-cards-one">
+          <a href="wp10.html"><strong>WP10</strong><span>Environmental digital twin and forecasts</span></a>
+        </div>
+        <p class="wp-output"><span>Research output</span> Forecasts and management scenarios</p>
+      </section>
+    </div>
+  </div>
+</figure>
+```
+
+## Work package leads
+
+The host institution and each supervisor's affiliation are shown separately, following the ASCENT proposal. WP11 lists its programme coordinators.
+
+::: {.table-scroll .wp-leads}
+| Work package | Research focus | Host institution | Supervisors and affiliations |
+|---|---|---|---|
+| [WP01](wp01.qmd) | Cross-sensor harmonisation | Wageningen University | Dainius Masiliūnas (Wageningen); Nandika Tsendbazar (Wageningen) |
+| [WP02](wp02.qmd) | Extending FLEX photosynthesis algorithms to other hyperspectral datasets | University of Twente | Christiaan van der Tol (Twente); Michiel van der Molen (Wageningen); Karin Rebel (Utrecht) |
+| [WP03](wp03.qmd) | From atmospheric correction to coupled Earth system retrieval | Leiden University | Marco Visser (Leiden); Bastiaan van Diedenhoven (SRON) |
+| [WP04](wp04.qmd) | Multiscale hyperspectral retrieval of plant functional traits for ecosystem monitoring | University of Twente | Roshanak Darvishzadeh (Twente); Haidi Abdullah (Twente); Stefan Dekker (NIOO-KNAW and Utrecht) |
+| [WP05](wp05.qmd) | FLEX Cal/Val and ecosystem functioning across scales towards CHIME | Wageningen University | Carlos L. Camino González (Wageningen); Christiaan van der Tol (Twente); Lammert Kooistra (Wageningen) |
+| [WP06](wp06.qmd) | Retrieval and interpretation of satellite SIF over Europe | Wageningen University | Folkert Boersma (Wageningen); Gerbrand Koren (Utrecht); Christiaan van der Tol (Twente) |
+| [WP07](wp07.qmd) | Observing boreal forest responses to climate stressors from surface–atmosphere retrievals | Vrije Universiteit Amsterdam | Sander Houweling (VU Amsterdam and SRON); Thomas Janssen (Wageningen); Bor-Ting Jong (VU Amsterdam) |
+| [WP08](wp08.qmd) | Earth observation of ecosystem functioning under nitrogen deposition | NIOO-KNAW | Ciska Veen (NIOO-KNAW and Wageningen); Stefan Dekker (NIOO-KNAW and Utrecht); Benjamin Delory (Utrecht) |
+| [WP09](wp09.qmd) | Modelling carbon uptake responses to external pressures | Utrecht University | Gerbrand Koren (Utrecht); Karin Rebel (Utrecht); Michiel van der Molen (Wageningen) |
+| [WP10](wp10.qmd) | Projecting future ecosystem functioning through environmental digital twinning | Delft University of Technology | Joris Timmermans (Delft); Mariana Belgiu (Twente); Yijian Zeng (Twente) |
+| [WP11](wp11.qmd) | Management and networking activities | Wageningen University and University of Twente | Coordination: Lammert Kooistra (Wageningen); Roshanak Darvishzadeh (Twente) |
+:::

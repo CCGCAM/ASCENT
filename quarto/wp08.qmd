@@ -2,15 +2,26 @@
 title: "WP08 — Earth observation of ecosystem functioning under nitrogen deposition"
 ---
 
-Assess how nitrogen deposition affects vegetation traits and ecosystem functioning across environmental gradients.
+## Main goal
 
-**Participating institutions:** Netherlands Institute of Ecology (NIOO-KNAW) and consortium collaborators.
+Test how hyperspectral observations can reveal changes in ecosystem functioning under nitrogen deposition, from controlled grassland plots to forest landscapes.
+
+**Host institution:** Netherlands Institute of Ecology (NIOO-KNAW)  
+**Supervisors (proposal affiliations):** Ciska Veen (NIOO-KNAW and Wageningen University); Stefan Dekker (NIOO-KNAW and Utrecht University); Benjamin Delory (Utrecht University)
+
+**Participating institutions:** Netherlands Institute of Ecology (NIOO-KNAW); Utrecht University; University of Twente; Wageningen University.
 
 ## Research activities
 
 - Combine ecological field measurements and experimental observations with remotely sensed traits.
 - Compare responses across nitrogen deposition gradients and ecosystem types.
 - Evaluate the ability of hyperspectral observations to detect functional degradation.
+
+## Subactivities in the proposal
+
+- **WP8.1 — Local scale:** relate plant and ecosystem measurements to spectra in the Veluwe NutNet experiment.
+- **WP8.2 — Regional scale:** study grassland and forest sites along the Veluwe nitrogen-deposition gradient.
+- **WP8.3 — Continental scale:** connect EnMAP observations with the BETA-FOR beech-forest experiment in Germany.
 
 ## Expected contribution
 

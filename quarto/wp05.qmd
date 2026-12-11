@@ -2,7 +2,12 @@
 title: "WP05 — FLEX Cal/Val and ecosystem functioning across scales towards CHIME"
 ---
 
-Validate FLEX vegetation products and examine how remotely sensed plant traits and fluorescence relate to ecosystem fluxes.
+## Main goal
+
+Validate FLEX fluorescence and vegetation products with coordinated field and airborne measurements, then examine how those products relate to ecosystem carbon and water fluxes.
+
+**Host institution:** Wageningen University  
+**Supervisors (proposal affiliations):** Carlos L. Camino González (Wageningen University); Christiaan van der Tol (University of Twente); Lammert Kooistra (Wageningen University)
 
 **Participating institutions:** Wageningen University; University of Twente; Leiden University.
 
@@ -11,6 +16,13 @@ Validate FLEX vegetation products and examine how remotely sensed plant traits a
 - Implement the FLORA reference measurement and sampling framework at Dutch forest and grassland sites.
 - Develop hybrid radiative transfer and machine-learning retrievals, spatial upscaling and uncertainty estimates.
 - Relate vegetation traits and SIF to gross primary productivity and latent heat flux; assess transferability to CHIME.
+
+## Subactivities in the proposal
+
+- **WP5.1 — FLEX Cal/Val:** implement the FLORA reference-measurement framework at forest and grassland sites.
+- **WP5.2 — Hybrid retrieval and scaling:** combine radiative-transfer models and machine learning across observation scales.
+- **WP5.3 — Ecosystem functioning:** relate traits and SIF to productivity and latent heat flux.
+- **WP5.4 — CHIME transfer:** adapt retrievals and scaling methods to CHIME observations.
 
 ## Expected contribution
 

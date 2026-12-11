@@ -2,4 +2,8 @@
 title: News and events
 ---
 
-No programme updates published yet.
+## Mohammed Hajaldaw joins ASCENT WP5
+
+[Mohammed Hajaldaw](https://www.wur.nl/en/persons/maa-mohammed-hajaldaw) has joined Wageningen University as a PhD researcher working on [WP5](wp05.qmd), which links FLEX calibration and validation with ecosystem functioning across scales. His research combines hyperspectral, thermal, fluorescence and flux observations.
+
+The supervisory team is Prof. Dr. Lammert Kooistra and Dr. Carlos L. Camino González at Wageningen University, together with Dr. ir. Christiaan van der Tol at the University of Twente.

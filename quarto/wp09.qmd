@@ -2,15 +2,26 @@
 title: "WP09 — Modelling carbon uptake responses to external pressures"
 ---
 
-Use vegetation and photosynthesis observations to constrain process-based carbon-cycle models.
+## Main goal
 
-**Participating institutions:** Utrecht University and consortium collaborators.
+Use observations and the QUINCY vegetation model to quantify how drought, heat and nitrogen deposition affect carbon uptake and to explore future responses.
+
+**Host institution:** Utrecht University  
+**Supervisors (proposal affiliations):** Gerbrand Koren (Utrecht University); Karin Rebel (Utrecht University); Michiel van der Molen (Wageningen University)
+
+**Participating institutions:** Utrecht University; University of Twente; NIOO-KNAW; Wageningen University; Delft University of Technology.
 
 ## Research activities
 
 - Evaluate modelled vegetation dynamics and carbon uptake against flux and satellite observations.
 - Investigate responses to environmental pressures using the QUINCY model.
 - Assess the information gained from assimilation of hyperspectral retrievals.
+
+## Subactivities in the proposal
+
+- **WP9.1 — Veluwe calibration:** compare modelled carbon fluxes with tower, SIF and airborne measurements at Loobos and Speulderbos.
+- **WP9.2 — European analysis:** test SIF and carbon-cycle responses across European flux-tower sites.
+- **WP9.3 — Future scenarios:** model combined climate and nitrogen-deposition pressures.
 
 ## Expected contribution
 

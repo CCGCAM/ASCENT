@@ -2,15 +2,25 @@
 title: "WP11 — Management and networking activities"
 ---
 
-Coordinate the consortium and support interdisciplinary exchange.
+## Main goal
 
-**Participating institutions:** Wageningen University and consortium partners.
+Coordinate the consortium, keep the work packages connected and support networking and the use of project knowledge.
+
+**Host institution:** Wageningen University and University of Twente  
+**Coordination:** Lammert Kooistra (Wageningen University); Roshanak Darvishzadeh (University of Twente)
+
+**Participating institutions:** Wageningen University; University of Twente; all consortium institutions.
 
 ## Research activities
 
 - Coordinate research activities and progress reporting.
 - Organise training and collaboration for early-career researchers.
 - Engage scientific and societal stakeholders and support knowledge exchange.
+
+## Subactivities in the proposal
+
+- **WP11.1 — Project management:** coordinate delivery, finances, steering-committee decisions and cross-WP progress.
+- **WP11.2 — Networking and knowledge use:** organise exchange, dissemination and collaboration across the consortium.
 
 ## Expected contribution
 

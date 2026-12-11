@@ -2,7 +2,12 @@
 title: "WP07 — Observing boreal forest responses to climate stressors from surface–atmosphere retrievals"
 ---
 
-Investigate the response of boreal ecosystems to compound drought and heat events.
+## Main goal
+
+Use physically consistent satellite retrievals and vegetation models to understand how boreal ecosystems respond to drought, heat and related climate pressures.
+
+**Host institution:** Vrije Universiteit Amsterdam  
+**Supervisors (proposal affiliations):** Sander Houweling (Vrije Universiteit Amsterdam and SRON); Thomas Janssen (Wageningen University); Bor-Ting Jong (Vrije Universiteit Amsterdam)
 
 **Participating institutions:** Vrije Universiteit Amsterdam; Wageningen University; Leiden University; SRON.
 
@@ -11,6 +16,13 @@ Investigate the response of boreal ecosystems to compound drought and heat event
 - Characterise dry-heat events with satellite and meteorological observations.
 - Evaluate improved joint surface–atmosphere and SIF retrievals using field and flux data.
 - Examine vegetation–snow and vegetation–drought feedbacks and implications for carbon exchange.
+
+## Subactivities in the proposal
+
+- **WP7.1 — Boreal drought:** characterise dry and hot events using multiple satellite observations.
+- **WP7.2 — Vegetation response:** assess properties and functioning with improved hyperspectral retrievals.
+- **WP7.3 — Atmospheric CO2:** test links between coupled surface–atmosphere retrieval and CO2 estimates.
+- **WP7.4 — Process models:** evaluate vegetation-process representation in a dynamic global vegetation model.
 
 ## Expected contribution
 

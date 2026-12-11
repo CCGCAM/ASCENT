@@ -8,4 +8,8 @@ Prof. Dr. Lammert Kooistra
 Laboratory of Geo-information Science and Remote Sensing (GRS)  
 Wageningen University
 
+## FLEX Cal/Val and WP5 Scientific Contact
+
+Dr. Carlos L. Camino González
+
 [Wageningen University](https://www.wur.nl/en) · [Website source repository](https://github.com/CCGCAM/ASCENT)

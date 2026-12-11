@@ -2,15 +2,26 @@
 title: "WP10 — Projecting future ecosystem functioning through environmental digital twinning"
 ---
 
-Integrate Earth observation and ecosystem models to explore future vegetation functioning.
+## Main goal
 
-**Participating institutions:** TU Delft and consortium collaborators.
+Build a Veluwe environmental digital twin that combines Earth observations and process models to monitor ecosystem state, forecast change and explore management scenarios.
+
+**Host institution:** Delft University of Technology  
+**Supervisors (proposal affiliations):** Joris Timmermans (Delft University of Technology); Mariana Belgiu (University of Twente); Yijian Zeng (University of Twente)
+
+**Participating institutions:** Delft University of Technology; University of Twente; Utrecht University; NIOO-KNAW.
 
 ## Research activities
 
 - Combine harmonised EO products with process-based ecosystem simulations.
 - Develop predictive geospatial AI approaches within a digital twin framework.
 - Evaluate ecosystem management and environmental scenarios.
+
+## Subactivities in the proposal
+
+- **WP10.1 — Monitoring:** map ecosystem state variables across the Veluwe.
+- **WP10.2 — Short-term forecasts:** assimilate new observations into the digital twin and assess uncertainty.
+- **WP10.3 — Scenario exploration:** use geospatial foundation models to extend projections and interaction with the twin.
 
 ## Expected contribution
 

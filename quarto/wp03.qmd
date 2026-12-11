@@ -2,7 +2,12 @@
 title: "WP03 — From atmospheric correction to coupled Earth system retrieval"
 ---
 
-Estimate atmospheric and vegetation properties jointly rather than treating atmospheric correction as a separate step.
+## Main goal
+
+Develop a physically consistent retrieval that estimates atmospheric and vegetation properties together from satellite radiance, reducing biases introduced by separate correction steps.
+
+**Host institution:** Leiden University  
+**Supervisors (proposal affiliations):** Marco Visser (Leiden University); Bastiaan van Diedenhoven (SRON)
 
 **Participating institutions:** Leiden University; SRON; Wageningen University; TU Delft; Utrecht University.
 
@@ -11,6 +16,14 @@ Estimate atmospheric and vegetation properties jointly rather than treating atmo
 - Develop coupled surface–atmosphere radiative transfer and inversion.
 - Evaluate retrievals across contrasting ecosystems and sensor configurations.
 - Introduce spatial and temporal priors to improve consistency and parameter identifiability.
+
+## Subactivities in the proposal
+
+- **WP3.1 — Synthetic benchmark:** simulate coupled atmosphere–canopy signals for realistic missions and ecosystems.
+- **WP3.2 — Forward model:** build a modular model for radiance, polarisation and fluorescence observations.
+- **WP3.3 — Coupled retrieval:** develop and validate CO2M–CHIME retrievals over relatively homogeneous ecosystems.
+- **WP3.4 — Time series:** add spatial and temporal constraints in collaboration with WP1.
+- **WP3.5 — Stress tests:** evaluate the retrieval in heterogeneous ecosystems with other WPs.
 
 ## Expected contribution
 
