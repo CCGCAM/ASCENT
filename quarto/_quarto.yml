@@ -66,7 +66,7 @@ website:
       Space Agency (NLSA)" class="institution nlsa" href="https://www.nlsa.nl/en/what-does-nlsa-do/stimulate-innovation/science-support/go-programme/"
       title="GO programme"><span class="logo-frame"><img alt="" data-remote="https://www.nlsa.nl/app/uploads/2026/03/NLSA-LOGO-FC.png"
       onerror="if(this.dataset.original){this.src=this.dataset.original;delete this.dataset.original}else if(this.dataset.remote){this.src=this.dataset.remote;delete this.dataset.remote}else{this.hidden=true}" onload="this.closest('.institution').classList.add('has-logo')"
-      src="../assets/logos/nlsa-white.svg" data-original="../assets/logos/nlsa.png"/></span><span class="institution-name">Netherlands Space Agency (NLSA)</span></a></div></div></section><div
+      src="../assets/logos/nlsa-white.svg" data-original="../assets/logos/nlsa.png"/></span><span class="institution-name">Netherlands Space Agency (NLSA)</span></a></div></div></section><p class="preliminary-footer">Preliminary website — under development and subject to consortium review.</p><div
       class="quarto-credit">Website developed and maintained by Laboratory of Geo-information Science and Remote Sensing (GRS),
       Wageningen University · <a href="https://github.com/CCGCAM/ASCENT">Source repository</a></div>
 format:
