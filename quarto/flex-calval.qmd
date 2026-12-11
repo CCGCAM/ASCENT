@@ -9,9 +9,15 @@ title: FLEX calibration and validation
 
 ## WP5 and ESA FLORA
 
-ASCENT WP5 develops a multiscale validation and retrieval framework for ESA’s Fluorescence Explorer (FLEX), building on the ESA-approved FLORA project (FLEX Leaf Observation and Retrieval via hybrid Approaches, PP0106840). 
+ASCENT WP5 develops a multiscale validation and retrieval framework for ESA’s Fluorescence Explorer (FLEX), building on the ESA-approved FLORA project (FLEX Leaf Observation and Retrieval via hybrid Approaches, PP0106840). Field, airborne and satellite measurements are combined to test whether FLEX products represent vegetation traits, fluorescence and ecosystem functioning across scales.
 
-WP5 is hosted by Wageningen University, with the University of Twente and Leiden University. The supervisory team comprises Carlos Camino, Christiaan van der Tol and Lammert Kooistra.
+## WP5 team
+
+**Host institution:** Wageningen University. **Collaborating institutions:** University of Twente and Leiden University.
+
+**PhD researcher:** [Mohammed Hajaldaw](https://www.wur.nl/en/persons/maa-mohammed-hajaldaw), working on multiscale FLEX Cal/Val and ecosystem functioning. See the [programme update](news.qmd).
+
+**Scientific contact:** [Dr. Carlos L. Camino González](contact.qmd) (Wageningen University). The supervisory team in the ASCENT proposal also includes Dr. ir. Christiaan van der Tol (University of Twente) and Prof. Dr. Lammert Kooistra (Wageningen University).
 
 ## FLEX products
 
@@ -42,9 +48,9 @@ Field instrumentation and sampling methods are described under [field campaigns]
 
 ## FLORA sites and partners
 
-The Dutch validation focus is Loobos, Speulderbos and Cabauw. FLORA additionally describes a complementary alfalfa site in Italy, linked to HYDRA-EO and MELA. This Italian site is not presented as an ASCENT core site.
+The FLORA plan names four validation sites: Loobos and Speulderbos (forest) and Cabauw (grassland) in the Netherlands, plus a complementary alfalfa cropland site in Italy. The Italian site is supported by HYDRA-EO and MELA and is not an ASCENT core site. See [research sites](research-sites.qmd) for their measurement roles and connections to other WPs.
 
-FLORA brings together WU-DES, University of Twente, TU Delft, KNMI and CNR-IBE. See [research sites](research-sites.qmd).
+FLORA brings together WU-DES, University of Twente, TU Delft, KNMI and CNR-IBE.
 
 ## Expected outputs
 
